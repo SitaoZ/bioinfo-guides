@@ -1,21 +1,21 @@
 # bioinfo-guides
 A Beginner's Guide to Bioinformatics
 
-
+---
 ## a. 计算生物学（Computational Biology）
 
 ### a.1. 计算分子生物学/遗传学（Computational molecular biology/Genetics）
-*此节点下直接关联 d.1-d.6 数学/统计课程*
+*课程地址*
 
 ### a.2. 计算结构生物学（Computational structural biology）
-*此节点下直接关联 d.7-d.9 数学/统计课程*
+*课程地址*
 
 ### a.3. 生物模拟（Biological simulation）
-*此节点下直接关联 b.1-b.9 计算机科学课程*
+*课程地址*
 ### a.4 生物图形分析 （Bioimage analysis）
 
 ### a.5 计算生物学 （Computational Biology）
-概论或者其他
+
 ---
 
 ## b. 计算机科学（Computer Science）
